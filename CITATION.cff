@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the associated manuscript once available."
+title: "Correlation-edge AD/MCI"
+authors:
+  - family-names: "Leng"
+    given-names: "Bojun"
+    orcid: "https://orcid.org/0009-0003-0312-5706"
+repository-code: "https://github.com/FrankSamui/correlation-edge-ad-mci"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-05-30"

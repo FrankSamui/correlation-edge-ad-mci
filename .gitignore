@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+conda-env/
+*.egg-info/
+
+# Data
+GM/
+T1/
+*.nii
+*.nii.gz
+vbm_data.xlsx
+
+# Results
+edge_results/
+edge_results_2_1/
+explainable_results/
+*.xlsx
+*.csv
+*.tsv
+*.log
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
